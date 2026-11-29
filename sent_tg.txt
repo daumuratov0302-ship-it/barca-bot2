@@ -11447,3 +11447,6 @@ FCBarcelona_Arabic/350010
 FCBarcelona_Arabic/350011
 FCBarcelona_Arabic/350012
 FCBarcelona_Arabic/350013
+FCBarcelona_Arabic/350015
+FCBarcelona_Arabic/350017
+FCBarcelona_Arabic/350018
