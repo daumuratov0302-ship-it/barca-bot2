@@ -11612,3 +11612,6 @@ FCBarcelona_Arabic/350268
 FCBarcelona_Arabic/350269
 FCBarcelona_Arabic/350270
 FCBarcelona_Arabic/350271
+FCBarcelona_Arabic/350272
+FCBarcelona_Arabic/350273
+FCBarcelona_Arabic/350274
