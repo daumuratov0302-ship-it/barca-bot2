@@ -12164,3 +12164,6 @@ FCBarcelona_Arabic/351000
 FCBarcelona_Arabic/351001
 FCBarcelona_Arabic/351005
 FCBarcelona_Arabic/351011
+FCBarcelona_Arabic/351015
+FCBarcelona_Arabic/351019
+FCBarcelona_Arabic/351020
